@@ -1,0 +1,147 @@
+:root {
+  --bg-color: #f4f6f2;
+  --card-bg: #fdfdfb;
+  --primary-dark: #1a1a1a;
+  --text-muted: #666;
+  --border-radius: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Hero Section */
+.hero-banner {
+  background-color: var(--primary-dark);
+  color: white;
+  padding: 40px;
+  border-radius: var(--border-radius);
+  margin-bottom: 30px;
+}
+
+.hero-banner h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+  max-width: 700px;
+}
+
+/* Layout */
+.main-content {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 30px;
+}
+
+/* Sidebar */
+.sidebar {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: var(--border-radius);
+  height: fit-content;
+}
+
+.filter-group {
+  margin-bottom: 25px;
+}
+
+.filter-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.filter-group select, .filter-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+/* Feed & Cards */
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.card-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+}
+
+.category { background: #e8f5e9; color: #2e7d32; }
+.urgency-high { background: #ffebee; color: #c62828; }
+.status-solved { background: #e0f2f1; color: #00695c; }
+
+.card-title {
+  margin: 0 0 10px 0;
+  font-size: 1.25rem;
+}
+
+.card-desc {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.tag {
+  display: inline-block;
+  background: #f0f0f0;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  margin-right: 8px;
+  margin-top: 10px;
+}
+
+.card-footer {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.author-info span {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.open-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.open-btn:hover {
+  background: #f5f5f5;
+}

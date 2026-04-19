@@ -1,0 +1,156 @@
+/* .UL {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    font-size: 50px;
+    justify-content: space-around;
+    background-color: black;
+}
+
+.Link {
+
+    color: green;
+}
+
+.Link:hover {
+    color: red;
+}
+
+
+@media (max-width: 768px) {
+    .UL {
+        font-size: 30px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .UL li {
+        margin: 10px 0;
+    }
+} */
+
+
+
+
+/* Container set to transparent as requested */
+.navbar-container {
+    width: 100%;
+    padding: 20px 0;
+    background-color: transparent;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.navbar-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    /* Soft shadow to define the bar if it sits over light content */
+}
+
+/* Logo Styles */
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    background-color: #00a699;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.logo-text {
+    font-weight: 600;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+/* Nav Items */
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.03);
+    /* Very faint pill background */
+    color: black;
+    padding: 6px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.UL {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-item {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #666;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.nav-item.active {
+    background-color: #d8e4e2;
+    /* Matching the soft teal highlight */
+    color: #1a4d4a;
+}
+
+/* Right Side Actions */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.community-signals {
+    background: white;
+    border: 1px solid #eee;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.join-button {
+    background-color: #00a699;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.join-button:hover {
+    opacity: 0.9;
+}
+
+/* Responsive Logic */
+@media (max-width: 900px) {
+    .nav-links {
+        display: none;
+        /* Usually, you'd implement a hamburger menu here */
+    }
+
+    .community-signals {
+        display: none;
+    }
+}
